@@ -125,6 +125,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: FPS-Base-Android-APK
-          path: "$RUNNER_TEMP/project/fps_base_2/build/FPSBase.apk"
+          path: ${{ runner.temp }}/project/fps_base_2/build/FPSBase.apk
           if-no-files-found: error
           retention-days: 30
